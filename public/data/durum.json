@@ -254,11 +254,16 @@
    "zaman": "2026-11-30T12:45:57.453Z",
    "sonuc": "tamam",
    "mesaj": "1 yeni bülten, son bülten 2026-11-30"
+  },
+  {
+   "zaman": "2026-12-01T03:12:36.097Z",
+   "sonuc": "degisiklik-yok",
+   "mesaj": "Yeni bülten yok (hafta sonu, tatil ya da henüz yayımlanmadı)"
   }
  ],
  "sonBulten": "2026-11-30",
  "sonBasari": "2026-11-30T12:45:57.453Z",
- "sonKontrol": "2026-11-30T12:45:57.453Z",
- "sonSonuc": "tamam",
- "sonMesaj": "1 yeni bülten, son bülten 2026-11-30"
+ "sonKontrol": "2026-12-01T03:12:36.097Z",
+ "sonSonuc": "degisiklik-yok",
+ "sonMesaj": "Yeni bülten yok (hafta sonu, tatil ya da henüz yayımlanmadı)"
 }
