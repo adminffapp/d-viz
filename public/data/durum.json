@@ -274,11 +274,16 @@
    "zaman": "2026-12-02T12:45:53.364Z",
    "sonuc": "tamam",
    "mesaj": "1 yeni bülten, son bülten 2026-12-02"
+  },
+  {
+   "zaman": "2026-12-03T12:46:06.411Z",
+   "sonuc": "tamam",
+   "mesaj": "1 yeni bülten, son bülten 2026-12-03"
   }
  ],
- "sonBulten": "2026-12-02",
- "sonBasari": "2026-12-02T12:45:53.364Z",
- "sonKontrol": "2026-12-02T12:45:53.364Z",
+ "sonBulten": "2026-12-03",
+ "sonBasari": "2026-12-03T12:46:06.411Z",
+ "sonKontrol": "2026-12-03T12:46:06.411Z",
  "sonSonuc": "tamam",
- "sonMesaj": "1 yeni bülten, son bülten 2026-12-02"
+ "sonMesaj": "1 yeni bülten, son bülten 2026-12-03"
 }
