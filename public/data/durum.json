@@ -289,11 +289,16 @@
    "zaman": "2026-12-04T12:45:50.592Z",
    "sonuc": "tamam",
    "mesaj": "1 yeni bülten, son bülten 2026-12-04"
+  },
+  {
+   "zaman": "2026-12-04T21:12:44.116Z",
+   "sonuc": "degisiklik-yok",
+   "mesaj": "Yeni bülten yok (hafta sonu, tatil ya da henüz yayımlanmadı)"
   }
  ],
  "sonBulten": "2026-12-04",
  "sonBasari": "2026-12-04T12:45:50.592Z",
- "sonKontrol": "2026-12-04T12:45:50.592Z",
- "sonSonuc": "tamam",
- "sonMesaj": "1 yeni bülten, son bülten 2026-12-04"
+ "sonKontrol": "2026-12-04T21:12:44.116Z",
+ "sonSonuc": "degisiklik-yok",
+ "sonMesaj": "Yeni bülten yok (hafta sonu, tatil ya da henüz yayımlanmadı)"
 }
