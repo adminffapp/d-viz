@@ -1,11 +1,6 @@
 {
  "gecmis": [
   {
-   "zaman": "2026-11-16T12:45:44.724Z",
-   "sonuc": "tamam",
-   "mesaj": "1 yeni bülten, son bülten 2026-11-16"
-  },
-  {
    "zaman": "2026-11-16T14:15:35.429Z",
    "sonuc": "degisiklik-yok",
    "mesaj": "Yeni bülten yok (hafta sonu, tatil ya da henüz yayımlanmadı)"
@@ -299,11 +294,16 @@
    "zaman": "2026-12-24T12:45:22.961Z",
    "sonuc": "tamam",
    "mesaj": "1 yeni bülten, son bülten 2026-12-24"
+  },
+  {
+   "zaman": "2026-12-24T19:15:11.228Z",
+   "sonuc": "degisiklik-yok",
+   "mesaj": "Yeni bülten yok (hafta sonu, tatil ya da henüz yayımlanmadı)"
   }
  ],
  "sonBulten": "2026-12-24",
  "sonBasari": "2026-12-24T12:45:22.961Z",
- "sonKontrol": "2026-12-24T12:45:22.961Z",
- "sonSonuc": "tamam",
- "sonMesaj": "1 yeni bülten, son bülten 2026-12-24"
+ "sonKontrol": "2026-12-24T19:15:11.228Z",
+ "sonSonuc": "degisiklik-yok",
+ "sonMesaj": "Yeni bülten yok (hafta sonu, tatil ya da henüz yayımlanmadı)"
 }
